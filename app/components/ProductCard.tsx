@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "../data/products";
 
@@ -8,24 +9,20 @@ type ProductCardProps = {
 
 export default function ProductCard({ product }: ProductCardProps) {
   return (
-    <Link
-      href={`/products/${product.id}`}
-      className="product-card"
-    >
-      <div
-        className="product-art"
-        style={{ backgroundColor: product.accent }}
-      >
-        <span className="product-emoji">{product.emoji}</span>
+    <Link href={`/products/${product.id}`} className="product-card">
+      <div className="product-art">
+        <Image
+          src={product.image}
+          alt={product.name}
+          fill
+          sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+          style={{ objectFit: "cover" }}
+        />
       </div>
 
       <div className="product-info">
-        <span className="product-category">
-          {product.category}
-        </span>
-
+        <span className="product-category">{product.category}</span>
         <h2>{product.name}</h2>
-
         <p>{product.tagline}</p>
 
         <div className="product-bottom">

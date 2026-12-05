@@ -1,7 +1,18 @@
 
+import { Suspense } from "react";
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
+
+const Reviews = dynamic(
+  () => import("../../components/Reviews"),
+  {
+    loading: () => <p>Loading reviews...</p>,
+  }
+);
 
 type ProductPageProps = {
   params: Promise<{ id: string }>;
@@ -13,7 +24,36 @@ export function generateStaticParams() {
   }));
 }
 
-export default async function ProductPage({
+export async function generateMetadata({
+  params,
+}: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product Not Found | ShipYard",
+      description: "The requested product could not be found.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
+}
+
+export default function ProductPage({
+  params,
+}: ProductPageProps) {
+  return (
+    <Suspense fallback={<p>Loading product...</p>}>
+      <ProductDetails params={params} />
+    </Suspense>
+  );
+}
+
+async function ProductDetails({
   params,
 }: ProductPageProps) {
   const { id } = await params;
@@ -34,7 +74,13 @@ export default async function ProductPage({
           className="detail-art"
           style={{ backgroundColor: product.accent }}
         >
-          <span>{product.emoji}</span>
+          <Image
+            src={product.image}
+            alt={product.name}
+            fill
+            sizes="(max-width: 700px) 100vw, 50vw"
+            style={{ objectFit: "contain" }}
+          />
         </div>
 
         <div className="detail-info">
@@ -63,6 +109,8 @@ export default async function ProductPage({
           </ul>
         </div>
       </article>
+
+      <Reviews productName={product.name} />
     </main>
   );
 }

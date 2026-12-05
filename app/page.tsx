@@ -1,4 +1,4 @@
-
+import type { Metadata } from "next";
 import { products } from "./data/products";
 import ProductCard from "./components/ProductCard";
 
