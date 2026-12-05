@@ -5,16 +5,21 @@ import type { Product } from "../data/products";
 
 type ProductCardProps = {
   product: Product;
+  priority?: boolean;
 };
 
-export default function ProductCard({ product }: ProductCardProps) {
+export default function ProductCard({
+  product,
+  priority = false,
+}: ProductCardProps) {
   return (
     <Link href={`/products/${product.id}`} className="product-card">
       <div className="product-art">
         <Image
-          src={product.image}
+          src={`/Shipyard${product.image}`}
           alt={product.name}
           fill
+          priority={priority}
           sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
           style={{ objectFit: "cover" }}
         />

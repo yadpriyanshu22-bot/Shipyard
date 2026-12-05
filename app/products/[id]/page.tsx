@@ -75,7 +75,7 @@ async function ProductDetails({
           style={{ backgroundColor: product.accent }}
         >
           <Image
-            src={product.image}
+            src={`/Shipyard${product.image}`}
             alt={product.name}
             fill
             sizes="(max-width: 700px) 100vw, 50vw"
