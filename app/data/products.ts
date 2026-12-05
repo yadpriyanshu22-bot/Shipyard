@@ -24,7 +24,7 @@ export const products: Product[] = [
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
-     image: "/Shipyard/products/wave-runner.jpg",
+     image: "/products/wave-runner.jpg",
   },
   {
     id: "pulse-buds",
@@ -37,7 +37,7 @@ export const products: Product[] = [
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
-    image: "/Shipyard/products/earbuds.jpeg",
+    image: "/products/earbuds.jpeg",
   },
   {
     id: "nova-watch",
@@ -50,7 +50,7 @@ export const products: Product[] = [
     description:
       "A modern smartwatch with activity tracking and a bright display.",
     specs: ["Activity tracking", "Bright display", "Long battery life", "Water resistant"],
-     image: "/Shipyard/products/watch.jpeg",
+     image: "/products/watch.jpeg",
   },
   {
     id: "orbit-speaker",
@@ -63,7 +63,7 @@ export const products: Product[] = [
     description:
       "A compact wireless speaker with clear and powerful sound.",
     specs: ["Bluetooth connectivity", "Portable design", "Rich sound", "USB-C charging"],
-    image: "/Shipyard/products/speaker.jpeg",
+    image: "/products/speaker.jpeg",
   },
   {
     id: "pixel-camera",
@@ -76,7 +76,7 @@ export const products: Product[] = [
     description:
       "A compact digital camera designed for simple everyday photography.",
     specs: ["Digital zoom", "HD video", "Compact body", "Rechargeable battery"],
-    image: "/Shipyard/products/camera.avif",
+    image: "/products/camera.avif",
   },
   {
     id: "street-sneakers",
@@ -89,7 +89,7 @@ export const products: Product[] = [
     description:
       "Comfortable sneakers designed for casual everyday wear.",
     specs: ["Soft lining", "Rubber sole", "Lightweight design", "Unisex sizing"],
-    image: "/Shipyard/products/street-sneakers.jpeg",
+    image: "/products/street-sneakers.jpeg",
   },
 ];
 

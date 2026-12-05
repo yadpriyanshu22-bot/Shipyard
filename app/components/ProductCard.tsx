@@ -16,7 +16,7 @@ export default function ProductCard({
     <Link href={`/products/${product.id}`} className="product-card">
       <div className="product-art">
         <Image
-          src={product.image}
+          src={`/Shipyard${product.image}`}
           alt={product.name}
           fill
           priority={priority}
