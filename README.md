@@ -19,7 +19,7 @@ https://yadpriyanshu22-bot.github.io/Shipyard/
 
 ## Lighthouse Performance
 
-- **Mobile Performance Score:** 99/100
+- **Mobile Performance Score:** 98/100
 - **Device:** Mobile
 - **Category:** Performance
 - **Tested on:** Deployed website
