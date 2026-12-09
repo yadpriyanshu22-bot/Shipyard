@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ShipYard – Product Catalog
 
-## Getting Started
+ShipYard is a responsive product catalog built using Next.js, React, and TypeScript. It allows users to explore everyday products, view product details, and browse product specifications through a clean and responsive interface.
 
-First, run the development server:
+## Live Website
+
+[Visit ShipYard](https://yadpriyanshu22-bot.github.io/Shipyard/)
+
+## Features
+
+- Responsive product catalog homepage.
+- Individual product detail pages.
+- Product images and specifications.
+- Lazy-loaded Reviews component using dynamic imports.
+- Loading page for improved navigation experience.
+- Error handling with a custom error page.
+- Custom 404 page for invalid routes.
+- Optimized fonts using Next.js `next/font` with Geist.
+- Optimized product images.
+- Static export and GitHub Pages deployment.
+
+## Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- CSS
+- GitHub Pages
+- GitHub Actions
+
+## Lighthouse Performance
+
+- **Mobile Performance Score:** 98/100
+- **Device:** Mobile
+- **Category:** Performance
+- **Tested on:** Deployed website
+- **Tool:** Google Chrome Lighthouse
+
+The project includes performance improvements such as optimized product images, Next.js font optimization, and lazy loading of the Reviews component.
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yadpriyanshu22-bot/Shipyard.git
+```
+
+Move into the project folder:
+
+```bash
+cd Shipyard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To create a production build, run:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+Shipyard/
+├── app/
+│   ├── components/
+│   ├── data/
+│   ├── products/
+│   │   └── [id]/
+│   ├── error.tsx
+│   ├── layout.tsx
+│   ├── loading.tsx
+│   ├── not-found.tsx
+│   └── page.tsx
+├── public/
+│   └── products/
+├── next.config.ts
+├── package.json
+└── README.md
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+The project is deployed using GitHub Pages and GitHub Actions.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Live Website:** https://yadpriyanshu22-bot.github.io/Shipyard/
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**GitHub Repository:** https://github.com/yadpriyanshu22-bot/Shipyard
+
+## Code Evidence
+
+- **Font Optimization:** `app/layout.tsx` – Uses Next.js `next/font` with Geist.
+- **Lazy Loading:** `app/products/[id]/page.tsx` – Dynamically loads the Reviews component.
+- **Custom 404 Page:** `app/not-found.tsx` – Displays a custom page for invalid routes.
+- **Loading State:** `app/loading.tsx`
+- **Error Handling:** `app/error.tsx`
+
+## Verification
+
+- Tested the homepage and product catalog.
+- Tested individual product detail pages.
+- Verified product images on the deployed website.
+- Verified the custom 404 page.
+- Verified GitHub Pages deployment.
+- Recorded a Mobile Lighthouse Performance score of 98/100.
+
+---
+
+**ShipYard – A Next.js Product Catalog Project.**

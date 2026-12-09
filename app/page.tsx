@@ -1,6 +1,12 @@
+
 import type { Metadata } from "next";
 import { products } from "./data/products";
 import ProductCard from "./components/ProductCard";
+
+export const metadata: Metadata = {
+  title: "ShipYard | Product Catalog",
+  description: "Explore our collection of stylish everyday products.",
+};
 
 export default function Home() {
   return (
@@ -31,10 +37,11 @@ export default function Home() {
         </div>
 
         <div className="product-grid">
-          {products.map((product) => (
+          {products.map((product, index) => (
             <ProductCard
               key={product.id}
               product={product}
+              priority={index === 0}
             />
           ))}
         </div>

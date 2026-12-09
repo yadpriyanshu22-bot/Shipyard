@@ -76,7 +76,7 @@ export const products: Product[] = [
     description:
       "A compact digital camera designed for simple everyday photography.",
     specs: ["Digital zoom", "HD video", "Compact body", "Rechargeable battery"],
-    image: "/products/camers.avif",
+    image: "/products/camera.avif",
   },
   {
     id: "street-sneakers",
